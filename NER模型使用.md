@@ -1,5 +1,4 @@
-###  使用步驟如下:
-***
+##  使用步驟如下:
 
 請先前到[ckip-transformers](https://github.com/ckiplab/ckip-transformers)的github網站，將整份檔案下載下來。  
   
