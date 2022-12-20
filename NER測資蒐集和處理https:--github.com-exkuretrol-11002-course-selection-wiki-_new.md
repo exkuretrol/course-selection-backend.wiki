@@ -28,4 +28,17 @@
 ```  
 &emsp;&emsp;下圖為目前我們所用的所有標籤。
 
-<img src="https://user-images.githubusercontent.com/74603417/208696464-76fa90df-5ec8-4cc2-9c35-3fd5b946436f.png" alt="" width="40%" />
+1. `CAMPUS`=校區
+1. `CATEGORY`=選別(選修、必修）
+1. `CLASS`=班級
+1. `CREDIT`=學分
+1. `DEPARTMENT`=系別
+1. `EDUCATION`二學制（大學部、碩士班）
+1. `GRADE`=年級
+1. `GRADUATE`=畢業班
+1. `INTERNSHIP`=實習課
+1. `PEOPLE`=老師
+1. `SEMESTER`=學期
+1. `SUBJECT`=科目
+1. `TIME`=時間
+1. `O`=其他（不重要）
