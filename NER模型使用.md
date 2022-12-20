@@ -10,24 +10,8 @@ ner_driver = CkipNerChunker(model_name="/tmp/example")
 ```
 text = ["星期一的選修課", "李御璽老師星期三的課", "桃園校區資工系星期一下午一年級的必修課"]
 ```  
-&emsp;&emsp;若想要在執行中不斷的輸入測資去辨識，可以將部分程式內容改成如下:  
-```Python
-while True:
-    input = input()
-    text = []
-    if input == 'stop':
-        break
-    else:
-        
-    text.append(input)
-    ner = ner_driver(text)
+&emsp;&emsp;若想要在執行中不斷的輸入測資去辨識，可以參照我們的程式 [11002-course-selection/python/example/ner.py](https://github.com/exkuretrol/11002-course-selection/blob/main/python/example/ner.py)  
 
-    # Show results
-    for sentence, sentence_ner in zip(text, ner):
-        for entity in sentence_ner:
-            print(entity)
-        print()
-```
 3. 在其目錄下執行 `example.py` ，範例指令如下:  
 ```
 python example.py
