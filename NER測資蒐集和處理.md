@@ -4,7 +4,7 @@
 2. 對測資分割成一個一個的字並給予相對應的標籤。這是我們用來對策資進行分割和上標籤的網站 → <點擊我>
 
 &emsp;&emsp;下面是訓練測資的JSON檔內容範例:
-```
+```json
 {"tokens":["星","期","三","下","午","雄","健","老","師","的","課"],"tags":["B-TIME","I-TIME","E-TIME","B-TIME","E-TIME","B-PEOPLE","E-PEOPLE","O","O","O","O"]}
 {"tokens":["資","訊","學","院","的","微","積","分","一"],"tags":["B-DEPARTMENT","I-DEPARTMENT","I-DEPARTMENT","E-DEPARTMENT","O","B-SUBJECT","I-SUBJECT","I-SUBJECT","E-SUBJECT"]}
 {"tokens":["李","御","璽","老","師","的","機","器","學","習"],"tags":["B-PEOPLE","I-PEOPLE","E-PEOPLE","O","O","O","B-SUBJECT","I-SUBJECT","I-SUBJECT","E-SUBJECT"]}
@@ -23,6 +23,6 @@
 ```
 &emsp;&emsp;我們是用BIOES標注法，所以標籤前面會有B、I、E、S其中一個。 B:開頭 I:中間 E:結尾 O:不重要 S:單詞(EX:陳 -> S-PEOPLE)。  
 &emsp;&emsp;如果今天要新增一個新標籤，只需在訓練的JSON檔增加一個文本和相對應的標籤即可，如下。
-```
+```json
 {"tokens":["我","要","找","北","極","熊"],"tags":["O","O","O","B-ANIMAL","I-ANIMAL","E-ANIMAL"]}
 ```
