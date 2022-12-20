@@ -26,5 +26,5 @@
 ```json
 {"tokens":["我","要","找","北","極","熊"],"tags":["O","O","O","B-ANIMAL","I-ANIMAL","E-ANIMAL"]}
 ```  
-&emsp;&emsp;下突圍目前我們所用的所有標籤。
+&emsp;&emsp;下圖為目前我們所用的所有標籤。
 ![image](https://user-images.githubusercontent.com/74603417/208696464-76fa90df-5ec8-4cc2-9c35-3fd5b946436f.png)
