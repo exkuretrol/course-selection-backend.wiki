@@ -1,3 +1,4 @@
+## 訓練步驟如下:
 請先去[huggingface/transformers](https://github.com/huggingface/transformers)的github網站，將整份檔案下載下來。  
   
 1. 下載完後，請到huggingface-transformer中的 `transformers/examples/pytorch/token-classification` 文件夾裡並開啟 `run_ner.py` 修改裡面的程式。請在 `AutoModelForTokenClassification.from_pretrained()` (大約346行)裡，增加 `ignore_mismatched_sizes=True`，如下。
