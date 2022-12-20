@@ -40,4 +40,5 @@ python run_ner.py \
 &emsp;&emsp;&emsp;--開始驗證  
 
 &emsp;&emsp;訓練完的結果如下圖:  
+  
 ![image](https://user-images.githubusercontent.com/74603417/208682059-72424fd5-028c-43c0-9c3d-3582a9ac8a35.png)
