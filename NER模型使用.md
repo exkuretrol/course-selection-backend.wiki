@@ -1,3 +1,6 @@
+###  使用步驟如下:
+***
+
 請先前到[ckip-transformers](https://github.com/ckiplab/ckip-transformers)的github網站，將整份檔案下載下來。  
   
 1. 先開啟 `ckip-transformers/example/` 的 `example.py` 。並將原本的 `ner_driver = CkipNerChunker(model="bert-base")` 的括號內容改成 `(model_name="你的模型路徑")` ，範例如下。  
